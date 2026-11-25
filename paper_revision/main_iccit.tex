@@ -22,10 +22,18 @@
 % TODO camera-ready: replace with the authors' names, affiliations, and e-mails.
 \author{\IEEEauthorblockN{Anonymous Authors}}
 
-% ICCIT 2026 conference footer, bottom of the first page (left column).
-\IEEEpubid{\makebox[\columnwidth]{\parbox{\columnwidth}{\footnotesize
-2026 29th International Conference on Computer and Information Technology (ICCIT)\\
-18--20 December 2026, Cox's Bazar, Bangladesh}}\hspace{\columnsep}\makebox[\columnwidth]{}}
+% ICCIT 2026 camera-ready requirements, first page only:
+% header (top-left): conference name and dates; footer (bottom-left): IEEE copyright notice.
+\makeatletter
+\let\ICCIT@oldtitlestyle\ps@IEEEtitlepagestyle
+\def\ps@IEEEtitlepagestyle{\ICCIT@oldtitlestyle
+  \def\@oddhead{\parbox[b]{\textwidth}{\raggedright\footnotesize
+    2026 29th International Conference on Computer and Information Technology (ICCIT)\\
+    18-20 December 2026, Cox's Bazar, Bangladesh}\hfil}%
+  \let\@evenhead\@oddhead}
+\makeatother
+\IEEEpubid{\makebox[\columnwidth]{979-8-3195-0171-4/26/\$31.00~\copyright2026 IEEE \hfill}
+\hspace{\columnsep}\makebox[\columnwidth]{ }}
 
 \maketitle
 
